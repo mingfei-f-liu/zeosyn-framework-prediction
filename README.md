@@ -1,6 +1,6 @@
 # Predicting Zeolite Frameworks from Synthesis Recipes
 
-Mingfei Liu and Sushrit Garapati, CHE1147 Team 15, University of Toronto.
+Mingfei Liu and Sushrit Garapati, Fall 2026, CHE1147 Team 15, University of Toronto.
 
 This project predicts one of ten common zeolite frameworks from ingredients,
 crystallization conditions, and organic-template features in 6,408 ZeoSyn recipes.
