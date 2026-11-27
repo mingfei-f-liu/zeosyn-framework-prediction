@@ -1,0 +1,551 @@
+feature,display_name,mean_absolute_shap
+Si_per_framework_former,Si / (Si + Al + P),0.49274697418332464
+identity,Organic-template identity,0.3978268279010326
+cryst_temp,Crystallization temperature,0.25496567129204367
+scaffold,Organic-template scaffold,0.198731677840631
+Si,Si,0.18022767480371737
+cryst_time,Crystallization time,0.17948404841948604
+Al_per_framework_former,Al / (Si + Al + P),0.1411138312066017
+P,P,0.12784156534580063
+Na,Na,0.12412568379194143
+Al,Al,0.11701076553188984
+osda_total_per_framework_former,Total template / (Si + Al + P),0.11059992931864054
+morgan_390,Organic-template fingerprint bit 390,0.09116197050351092
+alkali_total_per_framework_former,Total alkali / (Si + Al + P),0.09024492986685785
+H2O,Water amount,0.08210838522062042
+sda1,First organic template amount,0.07662192839639739
+morgan_282,Organic-template fingerprint bit 282,0.07248614221362734
+H2O_per_framework_former,H₂O / (Si + Al + P),0.07078010268662527
+osda_rotatable_bonds,osda rotatable bonds,0.06708981698329962
+OH,OH,0.06388728816287259
+P_per_framework_former,P / (Si + Al + P),0.062446268582496904
+osda_molecular_weight,osda molecular weight,0.061939154590675574
+osda_logP,osda logP,0.05902257831246797
+Na_per_framework_former,Na / (Si + Al + P),0.05534010691515589
+morgan_419,Organic-template fingerprint bit 419,0.05288686683614407
+sda1_per_framework_former,sda1 / (Si + Al + P),0.05180163400359463
+OH_per_framework_former,OH / (Si + Al + P),0.043563583645512875
+osda_tpsa,osda tpsa,0.038936015594755756
+osda_heavy_atoms,osda heavy atoms,0.034480871740387165
+F_per_framework_former,F / (Si + Al + P),0.03333529033803795
+morgan_056,Organic-template fingerprint bit 56,0.032208874478457834
+morgan_128,Organic-template fingerprint bit 128,0.03161285347376494
+morgan_331,Organic-template fingerprint bit 331,0.03098556391024691
+morgan_414,Organic-template fingerprint bit 414,0.029709484220178835
+osda_formal_charge,osda formal charge,0.02908719822727245
+morgan_369,Organic-template fingerprint bit 369,0.02616658920917674
+morgan_058,Organic-template fingerprint bit 58,0.025763577122170454
+osda_h_acceptors,osda h acceptors,0.02527270302000405
+morgan_166,Organic-template fingerprint bit 166,0.022765890088767907
+morgan_501,Organic-template fingerprint bit 501,0.021602420175914884
+osda_fraction_csp3,osda fraction csp3,0.0214724908215309
+morgan_325,Organic-template fingerprint bit 325,0.02066578922852721
+F,F,0.01973519404975018
+morgan_116,Organic-template fingerprint bit 116,0.01950768844786472
+K_per_framework_former,K / (Si + Al + P),0.01926389694846486
+K,K,0.01830241371427536
+morgan_087,Organic-template fingerprint bit 87,0.01794705685152018
+morgan_137,Organic-template fingerprint bit 137,0.015993323974641323
+morgan_080,Organic-template fingerprint bit 80,0.015502970081904464
+morgan_378,Organic-template fingerprint bit 378,0.014779541213264793
+morgan_063,Organic-template fingerprint bit 63,0.01475426841528674
+morgan_122,Organic-template fingerprint bit 122,0.014305385703536922
+morgan_356,Organic-template fingerprint bit 356,0.013639839786446367
+sda2_per_framework_former,sda2 / (Si + Al + P),0.01351860146212554
+B,B,0.013103629559891925
+solvent,solvent,0.011817195255536485
+morgan_079,Organic-template fingerprint bit 79,0.011362169941438398
+osda_h_donors,osda h donors,0.011016249006550773
+morgan_420,Organic-template fingerprint bit 420,0.010669049450777466
+morgan_268,Organic-template fingerprint bit 268,0.010577488271869297
+morgan_401,Organic-template fingerprint bit 401,0.010114893505918774
+morgan_294,Organic-template fingerprint bit 294,0.009978582314168608
+morgan_002,Organic-template fingerprint bit 2,0.009717170474870376
+morgan_425,Organic-template fingerprint bit 425,0.008182889255847195
+sda2,Second organic template amount,0.007969217638397131
+morgan_438,Organic-template fingerprint bit 438,0.007288978248769079
+morgan_336,Organic-template fingerprint bit 336,0.006953061102555248
+morgan_004,Organic-template fingerprint bit 4,0.006922259010567415
+morgan_507,Organic-template fingerprint bit 507,0.006305107573505456
+morgan_147,Organic-template fingerprint bit 147,0.006052195190079831
+morgan_033,Organic-template fingerprint bit 33,0.005547385028265395
+morgan_072,Organic-template fingerprint bit 72,0.005366325954552667
+morgan_385,Organic-template fingerprint bit 385,0.005140480247189566
+Ti,Ti,0.00511400493318385
+morgan_451,Organic-template fingerprint bit 451,0.0048553974241235375
+morgan_218,Organic-template fingerprint bit 218,0.004799559453107961
+morgan_283,Organic-template fingerprint bit 283,0.004544518087014545
+morgan_038,Organic-template fingerprint bit 38,0.004419150241311055
+osda_aromatic_rings,osda aromatic rings,0.004261013476324528
+morgan_492,Organic-template fingerprint bit 492,0.004219057026684308
+morgan_117,Organic-template fingerprint bit 117,0.0042139994553272685
+morgan_463,Organic-template fingerprint bit 463,0.004106631136018349
+Co,Co,0.004104353898143089
+Ge,Ge,0.003967595263327915
+morgan_304,Organic-template fingerprint bit 304,0.0037259970665225327
+morgan_198,Organic-template fingerprint bit 198,0.0036974807239196807
+morgan_422,Organic-template fingerprint bit 422,0.0036709165513585432
+morgan_469,Organic-template fingerprint bit 469,0.0036292452236922883
+morgan_001,Organic-template fingerprint bit 1,0.0035154456963066355
+morgan_155,Organic-template fingerprint bit 155,0.0033422414390822876
+morgan_133,Organic-template fingerprint bit 133,0.0032546184603137046
+morgan_245,Organic-template fingerprint bit 245,0.003253710592666038
+Zn,Zn,0.0031060842319595113
+morgan_319,Organic-template fingerprint bit 319,0.003054535889103225
+morgan_324,Organic-template fingerprint bit 324,0.0030516155885609974
+morgan_423,Organic-template fingerprint bit 423,0.0029968275662511303
+morgan_214,Organic-template fingerprint bit 214,0.0028696819628405935
+morgan_013,Organic-template fingerprint bit 13,0.0028552687654900518
+morgan_224,Organic-template fingerprint bit 224,0.002849478603441868
+morgan_019,Organic-template fingerprint bit 19,0.0028275261144475473
+morgan_305,Organic-template fingerprint bit 305,0.0026029439251975483
+morgan_426,Organic-template fingerprint bit 426,0.002589787082745401
+morgan_139,Organic-template fingerprint bit 139,0.002573031875001113
+Ge_per_framework_former,Ge / (Si + Al + P),0.002544632340087054
+morgan_209,Organic-template fingerprint bit 209,0.002528092207009674
+morgan_445,Organic-template fingerprint bit 445,0.002518386988001337
+Cu,Cu,0.002502416930595031
+morgan_455,Organic-template fingerprint bit 455,0.00240782402202066
+morgan_327,Organic-template fingerprint bit 327,0.0023893257540204224
+morgan_375,Organic-template fingerprint bit 375,0.0023753625703008714
+morgan_337,Organic-template fingerprint bit 337,0.0023202775220831917
+morgan_251,Organic-template fingerprint bit 251,0.0022939183563094223
+morgan_025,Organic-template fingerprint bit 25,0.002282314867355575
+morgan_467,Organic-template fingerprint bit 467,0.0022324547320649356
+morgan_302,Organic-template fingerprint bit 302,0.0022266483064086666
+morgan_096,Organic-template fingerprint bit 96,0.002102290385598513
+morgan_295,Organic-template fingerprint bit 295,0.002052233942291676
+Li,Li,0.0019918121784392043
+morgan_064,Organic-template fingerprint bit 64,0.0019059438398119869
+morgan_184,Organic-template fingerprint bit 184,0.0018462587937937835
+morgan_094,Organic-template fingerprint bit 94,0.001836263172029286
+morgan_301,Organic-template fingerprint bit 301,0.001830792550124737
+morgan_141,Organic-template fingerprint bit 141,0.0017759367706121848
+morgan_039,Organic-template fingerprint bit 39,0.0017379937821059167
+morgan_124,Organic-template fingerprint bit 124,0.0017260672849673325
+morgan_119,Organic-template fingerprint bit 119,0.001648041886424024
+morgan_493,Organic-template fingerprint bit 493,0.0016045905579377521
+morgan_042,Organic-template fingerprint bit 42,0.0016023304215471623
+morgan_212,Organic-template fingerprint bit 212,0.0015849280324524053
+morgan_284,Organic-template fingerprint bit 284,0.0015742145481778013
+Fe,Fe,0.0015721217307903183
+morgan_440,Organic-template fingerprint bit 440,0.001513758416978889
+morgan_384,Organic-template fingerprint bit 384,0.0015118008156300338
+morgan_434,Organic-template fingerprint bit 434,0.0015002062839573084
+acid,acid,0.0014701391985604897
+morgan_462,Organic-template fingerprint bit 462,0.0014249664794585481
+morgan_022,Organic-template fingerprint bit 22,0.0014004890422326711
+morgan_496,Organic-template fingerprint bit 496,0.0013858801471427545
+morgan_288,Organic-template fingerprint bit 288,0.0013465618952275236
+morgan_240,Organic-template fingerprint bit 240,0.0013350089834731236
+morgan_246,Organic-template fingerprint bit 246,0.0013349783169074934
+morgan_298,Organic-template fingerprint bit 298,0.001333965617294097
+morgan_272,Organic-template fingerprint bit 272,0.001293540645657871
+morgan_186,Organic-template fingerprint bit 186,0.0012875092365485282
+morgan_138,Organic-template fingerprint bit 138,0.0012820973612663131
+morgan_504,Organic-template fingerprint bit 504,0.0012809812382876154
+morgan_090,Organic-template fingerprint bit 90,0.0012763070351390496
+Ga,Ga,0.0012453548134310983
+morgan_163,Organic-template fingerprint bit 163,0.0012387262879795516
+morgan_136,Organic-template fingerprint bit 136,0.0012331875610440278
+morgan_391,Organic-template fingerprint bit 391,0.0012304142045181747
+morgan_111,Organic-template fingerprint bit 111,0.001230268853577863
+morgan_380,Organic-template fingerprint bit 380,0.0011888201619123678
+morgan_429,Organic-template fingerprint bit 429,0.001173309455655677
+morgan_447,Organic-template fingerprint bit 447,0.0011656928557779206
+morgan_449,Organic-template fingerprint bit 449,0.001159738097359871
+Sn,Sn,0.0011517841918482284
+morgan_313,Organic-template fingerprint bit 313,0.0011483794259940251
+morgan_167,Organic-template fingerprint bit 167,0.0011243715067294038
+morgan_379,Organic-template fingerprint bit 379,0.0010893427637229983
+morgan_015,Organic-template fingerprint bit 15,0.0010800919089074936
+morgan_045,Organic-template fingerprint bit 45,0.0010416572276109198
+morgan_194,Organic-template fingerprint bit 194,0.001041477927594617
+morgan_235,Organic-template fingerprint bit 235,0.0010312527767973529
+morgan_034,Organic-template fingerprint bit 34,0.001003376778909465
+morgan_059,Organic-template fingerprint bit 59,0.0009965974950272205
+morgan_121,Organic-template fingerprint bit 121,0.0009810068476718398
+morgan_276,Organic-template fingerprint bit 276,0.0009553648059961229
+morgan_222,Organic-template fingerprint bit 222,0.0009416432017436816
+morgan_473,Organic-template fingerprint bit 473,0.0009296556993722333
+morgan_161,Organic-template fingerprint bit 161,0.0008985228506079578
+morgan_431,Organic-template fingerprint bit 431,0.0008894877917674348
+morgan_092,Organic-template fingerprint bit 92,0.0008758621289850142
+Mn,Mn,0.0008728628876079664
+morgan_257,Organic-template fingerprint bit 257,0.000852825794745303
+morgan_321,Organic-template fingerprint bit 321,0.000828845681561286
+morgan_389,Organic-template fingerprint bit 389,0.0008265489424972839
+morgan_478,Organic-template fingerprint bit 478,0.0008163584358012344
+morgan_132,Organic-template fingerprint bit 132,0.0008076946089670213
+morgan_498,Organic-template fingerprint bit 498,0.0008014856267933689
+morgan_011,Organic-template fingerprint bit 11,0.0007818535267352414
+morgan_227,Organic-template fingerprint bit 227,0.0007806082864403979
+morgan_190,Organic-template fingerprint bit 190,0.0007775691706924596
+morgan_486,Organic-template fingerprint bit 486,0.0007756569846826338
+morgan_148,Organic-template fingerprint bit 148,0.0007555693062565125
+OSDA_status_Multiple OSDAs: weights missing,OSDA status Multiple OSDAs: weights missing,0.0007505934835401291
+morgan_036,Organic-template fingerprint bit 36,0.000749907878256693
+morgan_215,Organic-template fingerprint bit 215,0.0007469151695398694
+morgan_308,Organic-template fingerprint bit 308,0.0007455862146616584
+morgan_326,Organic-template fingerprint bit 326,0.0007406891978832178
+morgan_181,Organic-template fingerprint bit 181,0.0007165892901473684
+morgan_032,Organic-template fingerprint bit 32,0.0006873478491633619
+morgan_342,Organic-template fingerprint bit 342,0.0006871152992023563
+morgan_026,Organic-template fingerprint bit 26,0.000686987282963293
+morgan_069,Organic-template fingerprint bit 69,0.0006856799558088299
+morgan_442,Organic-template fingerprint bit 442,0.000681311669154736
+morgan_228,Organic-template fingerprint bit 228,0.0006794032834289561
+morgan_452,Organic-template fingerprint bit 452,0.0006725128126350925
+morgan_168,Organic-template fingerprint bit 168,0.0006707534506771702
+morgan_140,Organic-template fingerprint bit 140,0.0006596892955929302
+morgan_162,Organic-template fingerprint bit 162,0.0006445420942193298
+morgan_206,Organic-template fingerprint bit 206,0.0006436944700564801
+morgan_311,Organic-template fingerprint bit 311,0.0006433849216368299
+morgan_333,Organic-template fingerprint bit 333,0.0006184700804043969
+Mg,Mg,0.0006014139438353511
+morgan_134,Organic-template fingerprint bit 134,0.0005980770624625502
+morgan_211,Organic-template fingerprint bit 211,0.0005925175046381871
+morgan_175,Organic-template fingerprint bit 175,0.000585537145537022
+morgan_446,Organic-template fingerprint bit 446,0.0005839533193738773
+morgan_195,Organic-template fingerprint bit 195,0.0005679563265456208
+morgan_225,Organic-template fingerprint bit 225,0.0005656913932551645
+Li_per_framework_former,Li / (Si + Al + P),0.0005652513644154984
+morgan_350,Organic-template fingerprint bit 350,0.0005647495773362729
+morgan_152,Organic-template fingerprint bit 152,0.0005582676292012316
+morgan_411,Organic-template fingerprint bit 411,0.0005496823392969834
+morgan_374,Organic-template fingerprint bit 374,0.000545251474151982
+morgan_210,Organic-template fingerprint bit 210,0.0005405416976736056
+morgan_363,Organic-template fingerprint bit 363,0.0005404297463232999
+morgan_448,Organic-template fingerprint bit 448,0.0005291293426714919
+morgan_073,Organic-template fingerprint bit 73,0.0005283501581209928
+morgan_091,Organic-template fingerprint bit 91,0.0005235194196768879
+morgan_221,Organic-template fingerprint bit 221,0.0005200951276086274
+morgan_028,Organic-template fingerprint bit 28,0.0005183813622814453
+morgan_316,Organic-template fingerprint bit 316,0.000512382597404914
+V,V,0.0005068880328815322
+morgan_008,Organic-template fingerprint bit 8,0.0005064271656206872
+morgan_341,Organic-template fingerprint bit 341,0.0005060083565396288
+morgan_067,Organic-template fingerprint bit 67,0.0005011888003072839
+morgan_114,Organic-template fingerprint bit 114,0.0004972163395619582
+morgan_151,Organic-template fingerprint bit 151,0.0004920949339600333
+morgan_088,Organic-template fingerprint bit 88,0.00048799518942014577
+morgan_320,Organic-template fingerprint bit 320,0.0004829308399718057
+morgan_258,Organic-template fingerprint bit 258,0.00047492522643322407
+morgan_409,Organic-template fingerprint bit 409,0.00046763429323579104
+morgan_491,Organic-template fingerprint bit 491,0.00046533674569540056
+morgan_078,Organic-template fingerprint bit 78,0.0004647726644490009
+morgan_461,Organic-template fingerprint bit 461,0.0004614511461094464
+morgan_285,Organic-template fingerprint bit 285,0.0004551965633394502
+morgan_060,Organic-template fingerprint bit 60,0.00044586241186848576
+morgan_260,Organic-template fingerprint bit 260,0.0004411074014584265
+morgan_077,Organic-template fingerprint bit 77,0.00042889166126216654
+morgan_029,Organic-template fingerprint bit 29,0.0004245909009940456
+morgan_129,Organic-template fingerprint bit 129,0.00042010284638627595
+morgan_233,Organic-template fingerprint bit 233,0.000418524259990288
+morgan_144,Organic-template fingerprint bit 144,0.0004122882606668704
+morgan_415,Organic-template fingerprint bit 415,0.0003996878186929695
+morgan_347,Organic-template fingerprint bit 347,0.00039844964059516463
+morgan_348,Organic-template fingerprint bit 348,0.0003964332368687359
+morgan_456,Organic-template fingerprint bit 456,0.00037970512919904365
+morgan_229,Organic-template fingerprint bit 229,0.0003684522451465494
+morgan_472,Organic-template fingerprint bit 472,0.0003599789364993484
+morgan_454,Organic-template fingerprint bit 454,0.00035133899729415565
+Ce,Ce,0.00035109893593132424
+morgan_187,Organic-template fingerprint bit 187,0.0003446651671375506
+morgan_178,Organic-template fingerprint bit 178,0.0003422109430010862
+morgan_497,Organic-template fingerprint bit 497,0.00033515351034212905
+morgan_037,Organic-template fingerprint bit 37,0.0003254928407366892
+morgan_349,Organic-template fingerprint bit 349,0.0003227242936753125
+morgan_370,Organic-template fingerprint bit 370,0.0003165939159409483
+morgan_392,Organic-template fingerprint bit 392,0.000313947313232387
+morgan_465,Organic-template fingerprint bit 465,0.00031286284353065994
+morgan_481,Organic-template fingerprint bit 481,0.0003092562862301002
+morgan_003,Organic-template fingerprint bit 3,0.000307646321283894
+morgan_009,Organic-template fingerprint bit 9,0.00030750988362870924
+morgan_386,Organic-template fingerprint bit 386,0.00030146269961648
+morgan_044,Organic-template fingerprint bit 44,0.00028742498362950423
+morgan_068,Organic-template fingerprint bit 68,0.00028589944347558665
+morgan_105,Organic-template fingerprint bit 105,0.00028410474922719133
+morgan_053,Organic-template fingerprint bit 53,0.0002827240037515422
+morgan_108,Organic-template fingerprint bit 108,0.00028032765554852494
+morgan_417,Organic-template fingerprint bit 417,0.00027697608485798654
+morgan_464,Organic-template fingerprint bit 464,0.00027315445711686574
+morgan_499,Organic-template fingerprint bit 499,0.0002719400481811449
+Ni,Ni,0.00026236546164158664
+morgan_196,Organic-template fingerprint bit 196,0.0002609414422739776
+morgan_405,Organic-template fingerprint bit 405,0.0002600260513035399
+morgan_051,Organic-template fingerprint bit 51,0.0002557456112207748
+morgan_232,Organic-template fingerprint bit 232,0.00025481159422525057
+morgan_176,Organic-template fingerprint bit 176,0.0002487052275263003
+morgan_143,Organic-template fingerprint bit 143,0.00024594582464871457
+morgan_381,Organic-template fingerprint bit 381,0.00024442360695674025
+morgan_317,Organic-template fingerprint bit 317,0.00023643057555923093
+morgan_412,Organic-template fingerprint bit 412,0.00023636464538373121
+morgan_018,Organic-template fingerprint bit 18,0.00023523223047373202
+morgan_330,Organic-template fingerprint bit 330,0.00023414058673176067
+morgan_074,Organic-template fingerprint bit 74,0.0002326558465245849
+morgan_437,Organic-template fingerprint bit 437,0.00023112547409896502
+morgan_395,Organic-template fingerprint bit 395,0.00022720002328214305
+morgan_230,Organic-template fingerprint bit 230,0.00022256335051534323
+morgan_169,Organic-template fingerprint bit 169,0.00021153123657087307
+morgan_310,Organic-template fingerprint bit 310,0.00020981164719810795
+morgan_131,Organic-template fingerprint bit 131,0.00020674247846154533
+morgan_110,Organic-template fingerprint bit 110,0.00020657309219818167
+morgan_179,Organic-template fingerprint bit 179,0.00020323423614094116
+morgan_376,Organic-template fingerprint bit 376,0.0001929834524757591
+morgan_297,Organic-template fingerprint bit 297,0.00019256267271657644
+morgan_200,Organic-template fingerprint bit 200,0.000188769049354725
+morgan_016,Organic-template fingerprint bit 16,0.00018864847340268785
+morgan_318,Organic-template fingerprint bit 318,0.00018038567785485596
+morgan_484,Organic-template fingerprint bit 484,0.00017985071892403514
+morgan_172,Organic-template fingerprint bit 172,0.0001795069431306945
+morgan_450,Organic-template fingerprint bit 450,0.00017268157532834618
+morgan_267,Organic-template fingerprint bit 267,0.0001722500559840766
+Cs,Cs,0.00016713393668432895
+morgan_071,Organic-template fingerprint bit 71,0.000163034705044515
+morgan_031,Organic-template fingerprint bit 31,0.00015858058363526616
+morgan_418,Organic-template fingerprint bit 418,0.00015677053329618662
+morgan_371,Organic-template fingerprint bit 371,0.00015480670281974452
+morgan_296,Organic-template fingerprint bit 296,0.00015472660259464437
+morgan_061,Organic-template fingerprint bit 61,0.0001427045272312727
+morgan_250,Organic-template fingerprint bit 250,0.00014132396943438138
+OSDA_status_recorded OSDA-free,OSDA status recorded OSDA-free,0.00013735035580967708
+morgan_430,Organic-template fingerprint bit 430,0.0001366388888146058
+morgan_075,Organic-template fingerprint bit 75,0.00013449997329030154
+morgan_021,Organic-template fingerprint bit 21,0.0001319655014623899
+morgan_424,Organic-template fingerprint bit 424,0.0001310931328439865
+morgan_085,Organic-template fingerprint bit 85,0.00013058501630689278
+morgan_328,Organic-template fingerprint bit 328,0.0001294976759720286
+morgan_238,Organic-template fingerprint bit 238,0.0001283907668931539
+morgan_490,Organic-template fingerprint bit 490,0.00012836492711178443
+morgan_158,Organic-template fingerprint bit 158,0.0001283296865109572
+morgan_281,Organic-template fingerprint bit 281,0.00012612781362829155
+morgan_357,Organic-template fingerprint bit 357,0.0001227792245256058
+morgan_500,Organic-template fingerprint bit 500,0.00012130856540177806
+morgan_142,Organic-template fingerprint bit 142,0.00012014147356636099
+morgan_383,Organic-template fingerprint bit 383,0.00011897335276899696
+morgan_220,Organic-template fingerprint bit 220,0.00011542980878461503
+morgan_205,Organic-template fingerprint bit 205,0.00011530573694456717
+morgan_466,Organic-template fingerprint bit 466,0.00011520830853363481
+morgan_007,Organic-template fingerprint bit 7,0.0001141615163054699
+morgan_207,Organic-template fingerprint bit 207,0.00011032613127711178
+morgan_156,Organic-template fingerprint bit 156,0.00010776796943223437
+morgan_413,Organic-template fingerprint bit 413,0.0001031357015618548
+morgan_171,Organic-template fingerprint bit 171,0.0001015817398906575
+morgan_483,Organic-template fingerprint bit 483,0.00010140196312447552
+morgan_406,Organic-template fingerprint bit 406,9.967251836741857e-05
+sda3,Third organic template amount,9.899953507676419e-05
+morgan_255,Organic-template fingerprint bit 255,9.870278280161019e-05
+morgan_270,Organic-template fingerprint bit 270,9.727855274952287e-05
+morgan_407,Organic-template fingerprint bit 407,9.60859442158669e-05
+morgan_253,Organic-template fingerprint bit 253,9.509343371957893e-05
+morgan_287,Organic-template fingerprint bit 287,9.508746136347629e-05
+OSDA_status_descriptors calculated,OSDA status descriptors calculated,9.49996121329402e-05
+morgan_120,Organic-template fingerprint bit 120,9.375933717631522e-05
+morgan_274,Organic-template fingerprint bit 274,9.251158723940773e-05
+morgan_102,Organic-template fingerprint bit 102,9.248895265959017e-05
+morgan_427,Organic-template fingerprint bit 427,9.199834346464572e-05
+morgan_457,Organic-template fingerprint bit 457,9.199307392222408e-05
+morgan_256,Organic-template fingerprint bit 256,9.061076429079679e-05
+morgan_394,Organic-template fingerprint bit 394,9.037423397763361e-05
+morgan_146,Organic-template fingerprint bit 146,8.886513324985692e-05
+morgan_433,Organic-template fingerprint bit 433,8.878934557453896e-05
+morgan_046,Organic-template fingerprint bit 46,8.81172273635481e-05
+morgan_315,Organic-template fingerprint bit 315,8.604464498854122e-05
+OSDA_status_OSDA identity incomplete,OSDA status OSDA identity incomplete,8.551329418285968e-05
+morgan_273,Organic-template fingerprint bit 273,8.488527201889679e-05
+morgan_436,Organic-template fingerprint bit 436,7.922431775978731e-05
+morgan_365,Organic-template fingerprint bit 365,7.561913395654324e-05
+morgan_065,Organic-template fingerprint bit 65,7.469749802808548e-05
+morgan_444,Organic-template fingerprint bit 444,7.18585898557236e-05
+morgan_089,Organic-template fingerprint bit 89,7.146924304738567e-05
+morgan_346,Organic-template fingerprint bit 346,6.943544354969039e-05
+morgan_023,Organic-template fingerprint bit 23,6.868933880966014e-05
+morgan_314,Organic-template fingerprint bit 314,6.750831932079349e-05
+morgan_010,Organic-template fingerprint bit 10,6.528123225926679e-05
+morgan_494,Organic-template fingerprint bit 494,6.457001851522521e-05
+morgan_247,Organic-template fingerprint bit 247,6.407289811957565e-05
+morgan_106,Organic-template fingerprint bit 106,6.403106948027293e-05
+morgan_323,Organic-template fingerprint bit 323,6.386010344519576e-05
+morgan_339,Organic-template fingerprint bit 339,6.289236097165734e-05
+morgan_362,Organic-template fingerprint bit 362,6.192680867997821e-05
+morgan_047,Organic-template fingerprint bit 47,6.174849665148303e-05
+morgan_359,Organic-template fingerprint bit 359,6.098017492084742e-05
+morgan_312,Organic-template fingerprint bit 312,6.062365987939984e-05
+morgan_057,Organic-template fingerprint bit 57,6.051303173879722e-05
+morgan_202,Organic-template fingerprint bit 202,5.808315821312269e-05
+morgan_157,Organic-template fingerprint bit 157,5.7894837726697194e-05
+morgan_115,Organic-template fingerprint bit 115,5.668262538173089e-05
+morgan_062,Organic-template fingerprint bit 62,5.647339274944781e-05
+morgan_367,Organic-template fingerprint bit 367,5.6322103705419164e-05
+morgan_027,Organic-template fingerprint bit 27,5.614790408151553e-05
+morgan_066,Organic-template fingerprint bit 66,5.561384085618061e-05
+sda3_per_framework_former,sda3 / (Si + Al + P),5.3607591884621546e-05
+morgan_177,Organic-template fingerprint bit 177,5.3397700908193366e-05
+morgan_014,Organic-template fingerprint bit 14,4.950486883373508e-05
+morgan_239,Organic-template fingerprint bit 239,4.93025466991667e-05
+Cr,Cr,4.9058250184823654e-05
+morgan_153,Organic-template fingerprint bit 153,4.80272670191407e-05
+morgan_213,Organic-template fingerprint bit 213,4.7803418650846455e-05
+morgan_393,Organic-template fingerprint bit 393,4.679504372326487e-05
+morgan_104,Organic-template fingerprint bit 104,4.5210394404536404e-05
+morgan_098,Organic-template fingerprint bit 98,4.3178827420851445e-05
+morgan_005,Organic-template fingerprint bit 5,4.2933981634667924e-05
+morgan_188,Organic-template fingerprint bit 188,4.283885825741627e-05
+morgan_183,Organic-template fingerprint bit 183,4.048999243137083e-05
+morgan_118,Organic-template fingerprint bit 118,4.017587325349305e-05
+morgan_364,Organic-template fingerprint bit 364,3.997303597644244e-05
+morgan_243,Organic-template fingerprint bit 243,3.982091657458082e-05
+morgan_095,Organic-template fingerprint bit 95,3.9594375656720236e-05
+morgan_489,Organic-template fingerprint bit 489,3.90105757057079e-05
+morgan_361,Organic-template fingerprint bit 361,3.80237940434584e-05
+morgan_299,Organic-template fingerprint bit 299,3.773896329567138e-05
+morgan_006,Organic-template fingerprint bit 6,3.6370231603193776e-05
+morgan_145,Organic-template fingerprint bit 145,3.588004316627292e-05
+morgan_398,Organic-template fingerprint bit 398,3.3735072978548356e-05
+morgan_286,Organic-template fingerprint bit 286,3.352939399449812e-05
+morgan_410,Organic-template fingerprint bit 410,3.26757945388635e-05
+morgan_340,Organic-template fingerprint bit 340,3.142763397445614e-05
+morgan_123,Organic-template fingerprint bit 123,3.07338889662218e-05
+morgan_149,Organic-template fingerprint bit 149,3.0331615300730487e-05
+Zr,Zr,2.820320965949476e-05
+morgan_000,Organic-template fingerprint bit 0,2.689332203431736e-05
+morgan_377,Organic-template fingerprint bit 377,2.593821930931993e-05
+morgan_396,Organic-template fingerprint bit 396,2.549994583681903e-05
+morgan_408,Organic-template fingerprint bit 408,2.523605178604809e-05
+morgan_182,Organic-template fingerprint bit 182,2.4862902217011265e-05
+morgan_201,Organic-template fingerprint bit 201,2.3350913289897696e-05
+morgan_388,Organic-template fingerprint bit 388,2.3223357243804476e-05
+morgan_334,Organic-template fingerprint bit 334,2.2498393193523937e-05
+morgan_040,Organic-template fingerprint bit 40,2.1683602100754748e-05
+morgan_510,Organic-template fingerprint bit 510,2.1590979473452694e-05
+morgan_024,Organic-template fingerprint bit 24,2.142664865655181e-05
+morgan_259,Organic-template fingerprint bit 259,2.134532059337017e-05
+morgan_086,Organic-template fingerprint bit 86,2.0321109231882332e-05
+morgan_458,Organic-template fingerprint bit 458,2.0151658386935523e-05
+morgan_476,Organic-template fingerprint bit 476,1.9614802043435863e-05
+morgan_355,Organic-template fingerprint bit 355,1.9378596596572566e-05
+morgan_403,Organic-template fingerprint bit 403,1.9254984597180346e-05
+Sr,Sr,1.891575835909169e-05
+morgan_197,Organic-template fingerprint bit 197,1.8080693737062387e-05
+morgan_208,Organic-template fingerprint bit 208,1.7903906944812563e-05
+morgan_113,Organic-template fingerprint bit 113,1.778656920175339e-05
+morgan_109,Organic-template fingerprint bit 109,1.613237724186949e-05
+morgan_097,Organic-template fingerprint bit 97,1.6055533297005285e-05
+morgan_366,Organic-template fingerprint bit 366,1.601256651247232e-05
+morgan_189,Organic-template fingerprint bit 189,1.5282002797842484e-05
+morgan_343,Organic-template fingerprint bit 343,1.5238196115566963e-05
+morgan_164,Organic-template fingerprint bit 164,1.5221518186846043e-05
+morgan_150,Organic-template fingerprint bit 150,1.3929768856797893e-05
+morgan_012,Organic-template fingerprint bit 12,1.368554840843619e-05
+morgan_180,Organic-template fingerprint bit 180,1.33699884295496e-05
+morgan_291,Organic-template fingerprint bit 291,1.3336381094258991e-05
+morgan_050,Organic-template fingerprint bit 50,1.325418733129089e-05
+morgan_017,Organic-template fingerprint bit 17,1.2349909485115654e-05
+morgan_103,Organic-template fingerprint bit 103,1.2181919570756307e-05
+morgan_263,Organic-template fingerprint bit 263,1.2174061353026067e-05
+morgan_482,Organic-template fingerprint bit 482,1.2049924318139526e-05
+morgan_277,Organic-template fingerprint bit 277,1.160320226877219e-05
+morgan_076,Organic-template fingerprint bit 76,1.1011844333904422e-05
+morgan_130,Organic-template fingerprint bit 130,9.740176991119133e-06
+morgan_495,Organic-template fingerprint bit 495,9.71276862795991e-06
+morgan_372,Organic-template fingerprint bit 372,9.661253168911524e-06
+morgan_332,Organic-template fingerprint bit 332,8.686685872526152e-06
+morgan_279,Organic-template fingerprint bit 279,7.676505352504866e-06
+morgan_226,Organic-template fingerprint bit 226,7.635262862280095e-06
+morgan_275,Organic-template fingerprint bit 275,7.608362237885989e-06
+morgan_165,Organic-template fingerprint bit 165,7.489219781854368e-06
+morgan_289,Organic-template fingerprint bit 289,7.1302892866791955e-06
+morgan_173,Organic-template fingerprint bit 173,6.947382250772477e-06
+morgan_193,Organic-template fingerprint bit 193,6.876567382033647e-06
+morgan_511,Organic-template fingerprint bit 511,6.811711779429992e-06
+morgan_360,Organic-template fingerprint bit 360,6.045875901477047e-06
+morgan_435,Organic-template fingerprint bit 435,6.006138467847776e-06
+morgan_093,Organic-template fingerprint bit 93,5.98065007430487e-06
+morgan_223,Organic-template fingerprint bit 223,5.431544155846332e-06
+morgan_112,Organic-template fingerprint bit 112,5.397091326320136e-06
+morgan_266,Organic-template fingerprint bit 266,5.318117530391115e-06
+morgan_303,Organic-template fingerprint bit 303,4.171583863833482e-06
+morgan_244,Organic-template fingerprint bit 244,4.097072751711705e-06
+morgan_453,Organic-template fingerprint bit 453,3.3920260061129827e-06
+morgan_052,Organic-template fingerprint bit 52,3.302920228904165e-06
+morgan_154,Organic-template fingerprint bit 154,3.2320634674812414e-06
+morgan_329,Organic-template fingerprint bit 329,2.776952510357645e-06
+morgan_217,Organic-template fingerprint bit 217,2.768431751387955e-06
+morgan_204,Organic-template fingerprint bit 204,2.6505844942027542e-06
+morgan_307,Organic-template fingerprint bit 307,2.32174876819936e-06
+morgan_432,Organic-template fingerprint bit 432,2.220316877506502e-06
+morgan_049,Organic-template fingerprint bit 49,2.070044914584162e-06
+morgan_477,Organic-template fingerprint bit 477,1.9771639158143802e-06
+morgan_503,Organic-template fingerprint bit 503,1.85439409808538e-06
+morgan_107,Organic-template fingerprint bit 107,1.6109163576580906e-06
+morgan_443,Organic-template fingerprint bit 443,1.162393421805403e-06
+morgan_126,Organic-template fingerprint bit 126,1.0986595971403329e-06
+morgan_509,Organic-template fingerprint bit 509,9.150544373801991e-07
+morgan_170,Organic-template fingerprint bit 170,8.913159971470869e-07
+morgan_236,Organic-template fingerprint bit 236,7.583332038023475e-07
+morgan_280,Organic-template fingerprint bit 280,4.2173669110781843e-07
+morgan_322,Organic-template fingerprint bit 322,2.0262860969869452e-07
+morgan_254,Organic-template fingerprint bit 254,0.0
+morgan_475,Organic-template fingerprint bit 475,0.0
+morgan_252,Organic-template fingerprint bit 252,0.0
+morgan_480,Organic-template fingerprint bit 480,0.0
+morgan_055,Organic-template fingerprint bit 55,0.0
+morgan_249,Organic-template fingerprint bit 249,0.0
+morgan_261,Organic-template fingerprint bit 261,0.0
+morgan_505,Organic-template fingerprint bit 505,0.0
+morgan_242,Organic-template fingerprint bit 242,0.0
+morgan_485,Organic-template fingerprint bit 485,0.0
+morgan_054,Organic-template fingerprint bit 54,0.0
+morgan_216,Organic-template fingerprint bit 216,0.0
+morgan_237,Organic-template fingerprint bit 237,0.0
+morgan_199,Organic-template fingerprint bit 199,0.0
+morgan_470,Organic-template fingerprint bit 470,0.0
+morgan_185,Organic-template fingerprint bit 185,0.0
+morgan_231,Organic-template fingerprint bit 231,0.0
+morgan_191,Organic-template fingerprint bit 191,0.0
+morgan_192,Organic-template fingerprint bit 192,0.0
+morgan_508,Organic-template fingerprint bit 508,0.0
+Ba,Ba,0.0
+morgan_506,Organic-template fingerprint bit 506,0.0
+Ca,Ca,0.0
+morgan_234,Organic-template fingerprint bit 234,0.0
+morgan_402,Organic-template fingerprint bit 402,0.0
+morgan_265,Organic-template fingerprint bit 265,0.0
+morgan_421,Organic-template fingerprint bit 421,0.0
+morgan_125,Organic-template fingerprint bit 125,0.0
+morgan_428,Organic-template fingerprint bit 428,0.0
+morgan_203,Organic-template fingerprint bit 203,0.0
+W,W,0.0
+morgan_099,Organic-template fingerprint bit 99,0.0
+morgan_368,Organic-template fingerprint bit 368,0.0
+La,La,0.0
+Y,Y,0.0
+morgan_269,Organic-template fingerprint bit 269,0.0
+Dy,Dy,0.0
+Ru,Ru,0.0
+morgan_373,Organic-template fingerprint bit 373,0.0
+morgan_416,Organic-template fingerprint bit 416,0.0
+Ta,Ta,0.0
+Sm,Sm,0.0
+morgan_387,Organic-template fingerprint bit 387,0.0
+morgan_345,Organic-template fingerprint bit 345,0.0
+morgan_338,Organic-template fingerprint bit 338,0.0
+As,As,0.0
+osda_information_missing,Missing organic-template information,0.0
+morgan_271,Organic-template fingerprint bit 271,0.0
+morgan_278,Organic-template fingerprint bit 278,0.0
+morgan_159,Organic-template fingerprint bit 159,0.0
+morgan_399,Organic-template fingerprint bit 399,0.0
+morgan_290,Organic-template fingerprint bit 290,0.0
+morgan_292,Organic-template fingerprint bit 292,0.0
+morgan_293,Organic-template fingerprint bit 293,0.0
+morgan_035,Organic-template fingerprint bit 35,0.0
+morgan_306,Organic-template fingerprint bit 306,0.0
+morgan_081,Organic-template fingerprint bit 81,0.0
+morgan_082,Organic-template fingerprint bit 82,0.0
+Nb,Nb,0.0
+morgan_441,Organic-template fingerprint bit 441,0.0
+Be,Be,0.0
+morgan_335,Organic-template fingerprint bit 335,0.0
+Hf,Hf,0.0

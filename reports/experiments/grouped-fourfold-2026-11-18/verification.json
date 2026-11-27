@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "primary": "lgbm_new_10",
+  "grouped_folds": 4,
+  "validation_fits": 136,
+  "candidate_configurations": 34,
+  "final_fits": 6,
+  "all_saved_models_replayed": true,
+  "split_isolation_verified": true,
+  "model_lock_sha256": "c352f807be51577c25290daabea2573727d558dd7d21edc468f9638c6e2f2ccc",
+  "split_sha256": "d842986ddd4dcefee7fe8f705101f4bf713b4248acb83bc2197fdde8e0fd6d13",
+  "test_rows": 1282,
+  "development_rows": 5126
+}

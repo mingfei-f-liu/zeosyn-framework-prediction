@@ -1,0 +1,9 @@
+feature,display_name,mean_absolute_shap,lower_quartile_cutoff,upper_quartile_cutoff,median_shap_lower_quartile,median_shap_upper_quartile
+identity,Organic-template identity,0.40133726187089136,,,,
+Al_per_framework_former,Al / (Si + Al + P),0.3950548333456581,0.0024937655860349122,0.2816901408450705,-0.20020475824980755,0.44615337131272875
+Si_per_framework_former,Si / (Si + Al + P),0.2623263720047829,0.684931506849315,0.9975062344139651,0.2853429126317859,-0.1313689112240492
+cryst_temp,Crystallization temperature,0.24856977640529182,150.0,170.0,0.04805281076128346,-0.13533613861389693
+scaffold,Organic-template scaffold,0.22356281811016285,,,,
+H2O_per_framework_former,H₂O / (Si + Al + P),0.21962791217136857,9.999999999999998,39.041095890410965,-0.11961011636961157,0.6856408021439113
+F_per_framework_former,F / (Si + Al + P),0.1946313546301299,,,,
+osda_total_per_framework_former,Total template / (Si + Al + P),0.1943649244980019,0.10869565217391304,0.5000000000000001,-0.15444489720795923,0.3007417477711282

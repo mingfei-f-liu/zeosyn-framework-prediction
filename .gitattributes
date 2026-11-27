@@ -1,0 +1,8 @@
+* text=auto eol=lf
+/data/processed/*.csv -text
+/reports/experiments/** -text
+*.xlsx binary
+*.joblib binary
+*.npz binary
+*.png binary
+*.pdf binary

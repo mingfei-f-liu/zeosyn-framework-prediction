@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+data/interim/
+data/processed/audit/
+data/processed/recipes.csv
+data/processed/features.csv
+data/processed/feature_sets.json
+build/
+reproduce-colab-*-results.zip
+reports/experiments/reproduce-*/
+models/reproduce-*/

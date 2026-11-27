@@ -1,0 +1,14 @@
+{
+  "replicates": 2000,
+  "resampled_groups": 326,
+  "primary": "lgbm_new_10",
+  "reference": "rf_baseline",
+  "primary_macro_f1_ci": [
+    0.6830678416095752,
+    0.8219216484335088
+  ],
+  "paired_macro_f1_delta_ci": [
+    -0.028689088106689162,
+    0.06720971853822373
+  ]
+}

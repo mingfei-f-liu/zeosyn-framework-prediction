@@ -1,0 +1,1269 @@
+{
+  "created_utc": "2026-11-18T18:01:30.786055+00:00",
+  "evaluation": "Revised grouped four-fold 60/20/20 development",
+  "outer_split": {
+    "method": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "shuffle": false,
+    "test_fold": 0
+  },
+  "inner_split": {
+    "method": "StratifiedGroupKFold",
+    "n_splits": 4,
+    "shuffle": false
+  },
+  "split_sha256": "d842986ddd4dcefee7fe8f705101f4bf713b4248acb83bc2197fdde8e0fd6d13",
+  "split_design_note": "A shuffled pilot was stopped before test scoring because the test proportion was 17.62%. Deterministic class-balanced allocation gives 20.006% test and near equal validation folds. Only assignment sizes and class counts informed this correction; no seed search or test predictions were used.",
+  "selection": "Development mean macro-F1 only; bounded refinement; no test-driven iteration",
+  "blend_rule": "At least 0.005 mean macro-F1 gain and wins in at least three of four validation folds",
+  "test_history": "Revised partition of a repeatedly studied dataset. Rows in this test previously occurred in training, validation or test analyses; it is not a newly independent external test. This iteration freezes assignments and selects models on development CV before test scoring.",
+  "threads": 8,
+  "source_run": null,
+  "search_source_sha256": "21bc9440b57a558c3905ddce7922b8314522e7c1226718dbb3b860095652c1df",
+  "search_budget": "7 references, 2 feature checks, 21 tree variants, 4 adaptive LightGBM refinements, 18 fixed-weight two-family blends",
+  "candidates": [
+    {
+      "name": "majority",
+      "family": "dummy",
+      "features": "base",
+      "params": {},
+      "rationale": "Most frequent training label",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "rf_baseline",
+      "family": "rf",
+      "features": "base",
+      "params": {
+        "n_estimators": 100,
+        "min_samples_leaf": 3,
+        "max_features": "sqrt",
+        "class_weight": "balanced_subsample"
+      },
+      "rationale": "Reproduce the proposal-notebook all-input forest",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "rf_refine_03",
+      "family": "rf",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 650,
+        "min_samples_leaf": 2,
+        "max_features": 0.18,
+        "max_depth": null,
+        "class_weight": null
+      },
+      "rationale": "Refine around rf_ratios_morgan: {'n_estimators': 650, 'max_features': 0.18}",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "xgb_reference",
+      "family": "xgb",
+      "features": "base",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "learning_rate": 0.07,
+        "min_child_weight": 2,
+        "subsample": 0.9,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 2.0,
+        "reg_alpha": 0.0,
+        "gamma": 0.0,
+        "max_bin": 256
+      },
+      "rationale": "Establish a fixed boosting reference",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "xgb_ratios_morgan",
+      "family": "xgb",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 350,
+        "max_depth": 8,
+        "learning_rate": 0.06,
+        "min_child_weight": 5,
+        "subsample": 0.9,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 8,
+        "reg_alpha": 0.0,
+        "gamma": 0.0,
+        "max_bin": 256
+      },
+      "rationale": "Change inputs only relative to xgb_coarse_12",
+      "class_weight_power": 1,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_group_1",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0
+      },
+      "rationale": "Downweight recipes from larger groups at fixed LightGBM settings",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_categorical_effective_classes",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "Combine template categories and class weights based on group-adjusted counts",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "rf_ablation_composition",
+      "family": "rf",
+      "features": "composition",
+      "params": {
+        "n_estimators": 650,
+        "min_samples_leaf": 2,
+        "max_features": 0.18,
+        "max_depth": null,
+        "class_weight": null
+      },
+      "rationale": "Refine around rf_ratios_morgan: {'n_estimators': 650, 'max_features': 0.18}",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "rf_ablation_conditions",
+      "family": "rf",
+      "features": "conditions",
+      "params": {
+        "n_estimators": 650,
+        "min_samples_leaf": 2,
+        "max_features": 0.18,
+        "max_depth": null,
+        "class_weight": null
+      },
+      "rationale": "Refine around rf_ratios_morgan: {'n_estimators': 650, 'max_features': 0.18}",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "rf_new_01",
+      "family": "rf",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 450,
+        "min_samples_leaf": 1,
+        "max_features": 0.35,
+        "max_depth": null,
+        "class_weight": "balanced"
+      },
+      "rationale": "New-fold RF depth, leaf and sampling search: {'min_samples_leaf': 1, 'max_features': 0.35, 'class_weight': 'balanced'}",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "rf_new_02",
+      "family": "rf",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 450,
+        "min_samples_leaf": 2,
+        "max_features": 0.35,
+        "max_depth": 18,
+        "class_weight": null
+      },
+      "rationale": "New-fold RF depth, leaf and sampling search: {'min_samples_leaf': 2, 'max_features': 0.35, 'max_depth': 18}",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "rf_new_03",
+      "family": "rf",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 450,
+        "min_samples_leaf": 3,
+        "max_features": 0.5,
+        "max_depth": 24,
+        "class_weight": null
+      },
+      "rationale": "New-fold RF depth, leaf and sampling search: {'min_samples_leaf': 3, 'max_features': 0.5, 'max_depth': 24}",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "xgb_new_01",
+      "family": "xgb",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 600,
+        "max_depth": 4,
+        "learning_rate": 0.04,
+        "min_child_weight": 2,
+        "subsample": 0.9,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 8,
+        "reg_alpha": 0.0,
+        "gamma": 0.0,
+        "max_bin": 256
+      },
+      "rationale": "New-fold XGBoost capacity and class weights: {'max_depth': 4, 'min_child_weight': 2, 'n_estimators': 600, 'learning_rate': 0.04}, power=0.5",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "xgb_new_02",
+      "family": "xgb",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 6,
+        "learning_rate": 0.045,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 8,
+        "reg_alpha": 0.0,
+        "gamma": 0.0,
+        "max_bin": 256
+      },
+      "rationale": "New-fold XGBoost capacity and class weights: {'max_depth': 6, 'min_child_weight': 3, 'n_estimators': 500, 'learning_rate': 0.045}, power=0.5",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "xgb_new_03",
+      "family": "xgb",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 450,
+        "max_depth": 8,
+        "learning_rate": 0.045,
+        "min_child_weight": 3,
+        "subsample": 0.9,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 8,
+        "reg_alpha": 0.0,
+        "gamma": 0.0,
+        "max_bin": 256
+      },
+      "rationale": "New-fold XGBoost capacity and class weights: {'max_depth': 8, 'min_child_weight': 3, 'n_estimators': 450, 'learning_rate': 0.045}, power=0.5",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "xgb_new_04",
+      "family": "xgb",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 8,
+        "learning_rate": 0.04,
+        "min_child_weight": 5,
+        "subsample": 0.9,
+        "colsample_bytree": 0.85,
+        "reg_lambda": 8,
+        "reg_alpha": 0.0,
+        "gamma": 0.0,
+        "max_bin": 256
+      },
+      "rationale": "New-fold XGBoost capacity and class weights: {'max_depth': 8, 'min_child_weight': 5, 'n_estimators': 500, 'learning_rate': 0.04}, power=0.0",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "extra_new_01",
+      "family": "extra",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 500,
+        "min_samples_leaf": 1,
+        "max_features": 0.35
+      },
+      "rationale": "Compare more randomized tree thresholds",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "extra_new_02",
+      "family": "extra",
+      "features": "ratios_morgan",
+      "params": {
+        "n_estimators": 500,
+        "min_samples_leaf": 2,
+        "max_features": 0.65
+      },
+      "rationale": "Compare more randomized tree thresholds",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_01",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.055,
+        "n_estimators": 550,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "smaller categorical trees",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_02",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 63,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 12,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "larger categorical trees",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_03",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 25,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 10.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "stronger leaf and L2 regularization",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_04",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 30.0,
+        "cat_l2": 25.0,
+        "min_data_per_group": 15
+      },
+      "rationale": "stronger categorical regularization",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_05",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "weaker publication group downweighting",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_06",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "no publication group downweighting",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_07",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "no class reweighting",
+      "class_weight_power": 0.0,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_08",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "stronger class reweighting",
+      "class_weight_power": 1.0,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_09",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "scaffold category only",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_10",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "mask identity in 15 percent of training groups",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_11",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.055,
+        "n_estimators": 550,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0
+      },
+      "rationale": "smaller numeric trees and softer group weights",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_new_12",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 63,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 12,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0
+      },
+      "rationale": "larger numeric trees and softer group weights",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_refine_new_01",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.035,
+        "n_estimators": 650,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "Refine validation winner lgbm_new_10: {'n_estimators': 650, 'learning_rate': 0.035}, class power=0.5",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_refine_new_02",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.07,
+        "n_estimators": 250,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "Refine validation winner lgbm_new_10: {'n_estimators': 250, 'learning_rate': 0.07}, class power=0.5",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_refine_new_03",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 8,
+        "max_bin": 127,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.6,
+        "reg_lambda": 4.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8,
+        "reg_alpha": 0.2
+      },
+      "rationale": "Refine validation winner lgbm_new_10: {'colsample_bytree': 0.6, 'subsample': 0.8, 'reg_alpha': 0.2}, class power=0.5",
+      "class_weight_power": 0.5,
+      "seed": 1147
+    },
+    {
+      "name": "lgbm_refine_new_04",
+      "family": "lgbm",
+      "features": "ratios_morgan",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.055,
+        "n_estimators": 350,
+        "min_child_samples": 16,
+        "max_bin": 127,
+        "subsample": 0.9,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 8.0,
+        "cat_smooth": 12.0,
+        "cat_l2": 10.0,
+        "min_data_per_group": 8
+      },
+      "rationale": "Refine validation winner lgbm_new_10: {'min_child_samples': 16, 'reg_lambda': 8.0}, class power=0.25",
+      "class_weight_power": 0.25,
+      "seed": 1147
+    }
+  ],
+  "lightgbm_settings": {
+    "lgbm_group_1": {
+      "spec": {
+        "name": "lgbm_group_1",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0
+        },
+        "rationale": "Downweight recipes from larger groups at fixed LightGBM settings",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": false,
+      "category_fields": [],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_categorical_effective_classes": {
+      "spec": {
+        "name": "lgbm_categorical_effective_classes",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "Combine template categories and class weights based on group-adjusted counts",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_01": {
+      "spec": {
+        "name": "lgbm_new_01",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 15,
+          "learning_rate": 0.055,
+          "n_estimators": 550,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "smaller categorical trees",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_02": {
+      "spec": {
+        "name": "lgbm_new_02",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 63,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 12,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "larger categorical trees",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_03": {
+      "spec": {
+        "name": "lgbm_new_03",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 25,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 10.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "stronger leaf and L2 regularization",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_04": {
+      "spec": {
+        "name": "lgbm_new_04",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 30.0,
+          "cat_l2": 25.0,
+          "min_data_per_group": 15
+        },
+        "rationale": "stronger categorical regularization",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_05": {
+      "spec": {
+        "name": "lgbm_new_05",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "weaker publication group downweighting",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 0.5,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_06": {
+      "spec": {
+        "name": "lgbm_new_06",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "no publication group downweighting",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 0.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_07": {
+      "spec": {
+        "name": "lgbm_new_07",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "no class reweighting",
+        "class_weight_power": 0.0,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_08": {
+      "spec": {
+        "name": "lgbm_new_08",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "stronger class reweighting",
+        "class_weight_power": 1.0,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_09": {
+      "spec": {
+        "name": "lgbm_new_09",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "scaffold category only",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_10": {
+      "spec": {
+        "name": "lgbm_new_10",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "mask identity in 15 percent of training groups",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.15,
+      "mask_scaffold": false
+    },
+    "lgbm_new_11": {
+      "spec": {
+        "name": "lgbm_new_11",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 15,
+          "learning_rate": 0.055,
+          "n_estimators": 550,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0
+        },
+        "rationale": "smaller numeric trees and softer group weights",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 0.5,
+      "objective": "multiclass",
+      "grouped_class_counts": false,
+      "category_fields": [],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_new_12": {
+      "spec": {
+        "name": "lgbm_new_12",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 63,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 12,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0
+        },
+        "rationale": "larger numeric trees and softer group weights",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 0.5,
+      "objective": "multiclass",
+      "grouped_class_counts": false,
+      "category_fields": [],
+      "bag_seeds": [],
+      "category_dropout": 0.0,
+      "mask_scaffold": false
+    },
+    "lgbm_refine_new_01": {
+      "spec": {
+        "name": "lgbm_refine_new_01",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.035,
+          "n_estimators": 650,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "Refine validation winner lgbm_new_10: {'n_estimators': 650, 'learning_rate': 0.035}, class power=0.5",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.15,
+      "mask_scaffold": false
+    },
+    "lgbm_refine_new_02": {
+      "spec": {
+        "name": "lgbm_refine_new_02",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.07,
+          "n_estimators": 250,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "Refine validation winner lgbm_new_10: {'n_estimators': 250, 'learning_rate': 0.07}, class power=0.5",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.15,
+      "mask_scaffold": false
+    },
+    "lgbm_refine_new_03": {
+      "spec": {
+        "name": "lgbm_refine_new_03",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 8,
+          "max_bin": 127,
+          "subsample": 0.8,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.6,
+          "reg_lambda": 4.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8,
+          "reg_alpha": 0.2
+        },
+        "rationale": "Refine validation winner lgbm_new_10: {'colsample_bytree': 0.6, 'subsample': 0.8, 'reg_alpha': 0.2}, class power=0.5",
+        "class_weight_power": 0.5,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.15,
+      "mask_scaffold": false
+    },
+    "lgbm_refine_new_04": {
+      "spec": {
+        "name": "lgbm_refine_new_04",
+        "family": "lgbm",
+        "features": "ratios_morgan",
+        "params": {
+          "num_leaves": 31,
+          "learning_rate": 0.055,
+          "n_estimators": 350,
+          "min_child_samples": 16,
+          "max_bin": 127,
+          "subsample": 0.9,
+          "subsample_freq": 1,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 8.0,
+          "cat_smooth": 12.0,
+          "cat_l2": 10.0,
+          "min_data_per_group": 8
+        },
+        "rationale": "Refine validation winner lgbm_new_10: {'min_child_samples': 16, 'reg_lambda': 8.0}, class power=0.25",
+        "class_weight_power": 0.25,
+        "seed": 1147
+      },
+      "group_weight_power": 1.0,
+      "objective": "multiclass",
+      "grouped_class_counts": true,
+      "category_fields": [
+        "identity",
+        "scaffold"
+      ],
+      "bag_seeds": [],
+      "category_dropout": 0.15,
+      "mask_scaffold": false
+    }
+  }
+}

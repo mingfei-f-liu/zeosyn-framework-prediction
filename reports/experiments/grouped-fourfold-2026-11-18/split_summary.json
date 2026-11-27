@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "total_recipes": 6408,
+  "development_recipes": 5126,
+  "reserved_test_recipes": 1282,
+  "development_percent": 79.99375780274657,
+  "reserved_test_percent": 20.00624219725343,
+  "validation": "4 rotating fixed grouped folds within development; all publication years are eligible",
+  "validation_folds": 4,
+  "per_rotation_ratio_approx": "60% training / 20% validation / 20% reserved test",
+  "final_refit_ratio": "79.9938% development training / 20.0062% reserved test",
+  "minimum_training_class_recipes": 156,
+  "minimum_validation_class_recipes": 52,
+  "minimum_test_class_recipes": 53,
+  "all_ten_classes_in_every_partition": true,
+  "source_groups_papers_and_matching_recipes_disjoint": true,
+  "test_history": "Revised partition of a repeatedly studied dataset. Rows in this test previously occurred in training, validation or test analyses; it is not a newly independent external test. This iteration freezes assignments and selects models on development CV before test scoring.",
+  "ratio_note": "Whole source groups take priority over exact recipe percentages."
+}

@@ -1,0 +1,9 @@
+{
+  "model": "lgbm_new_10",
+  "model_sha256": "30b4c558857654892ff076152fea62734305d7e864f3641342855824ee8d3a96",
+  "test_recipes": 1282,
+  "framework_outputs": 10,
+  "features": 550,
+  "archived_probabilities_reproduced": true,
+  "maximum_raw_score_reconstruction_error": 6.794564910705958e-14
+}

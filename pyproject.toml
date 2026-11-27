@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zeosyn-framework-prediction"
+version = "0.1.0"
+description = "CHE1147 synthesis-recipe classification with grouped validation and reproducible experiments"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+authors = [
+  {name = "Mingfei Liu"},
+  {name = "Sushrit Garapati"},
+]
+dynamic = ["dependencies"]
+
+[project.scripts]
+zeosyn = "zeosyn.__main__:main"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["zeosyn*"]
+
+[tool.setuptools]
+include-package-data = false
